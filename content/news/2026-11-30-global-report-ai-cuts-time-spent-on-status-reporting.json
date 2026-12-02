@@ -1,0 +1,11 @@
+{
+  "region": "global",
+  "headline": "[Sample] Report: AI cuts time spent on status reporting",
+  "whyItMatters": "Reporting is the easiest place to start. Free up an hour a week first, then try harder tasks.",
+  "drop": 2,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

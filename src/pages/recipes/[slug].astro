@@ -1,0 +1,18 @@
+---
+// Shareable recipe links (e.g. on LinkedIn): /recipes/<slug> has its own title and preview,
+// then opens the recipe inside the app.
+import Base from "../../layouts/Base.astro";
+import { getCollection } from "astro:content";
+export async function getStaticPaths() {
+  const recipes = await getCollection("recipes");
+  return recipes.map((r) => ({ params: { slug: r.id }, props: { r } }));
+}
+const { r } = Astro.props;
+const target = `/#recipe-${r.id}`;
+const description = ((r.body || "").trim() || `Step-by-step AI recipe: ${r.data.title}.`).slice(0, 200);
+---
+<Base title={`${r.data.title} · Backlog AIchemy`} description={description} path={`/recipes/${r.id}`}>
+  <meta slot="head" http-equiv="refresh" content={`0; url=${target}`}>
+  <script is:inline define:vars={{ target }}>location.replace(target);</script>
+  <main class="wrap" style="padding:48px 16px"><p>Opening <a href={target}>{r.data.title}</a>…</p></main>
+</Base>

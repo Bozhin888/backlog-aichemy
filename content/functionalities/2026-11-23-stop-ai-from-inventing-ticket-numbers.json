@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] Stop AI from inventing ticket numbers",
+  "category": "tips",
+  "role": "project",
+  "forYourJob": "One line in your prompt makes it say \"unknown\" instead of guessing IDs.",
+  "recipe": "raci-matrix",
+  "drop": 1,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

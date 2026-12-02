@@ -1,0 +1,14 @@
+{
+  "region": "mk",
+  "headline": "[Event name]",
+  "whyItMatters": "First product meetup outside Skopje. Lightning talks and drinks.",
+  "drop": 2,
+  "source": {
+    "name": "",
+    "url": ""
+  },
+  "sample": true,
+  "type": "Meetup",
+  "place": "Bitola",
+  "eventDate": "[date]"
+}

@@ -1,0 +1,14 @@
+{
+  "region": "mk",
+  "headline": "[Workshop name]",
+  "whyItMatters": "Half day: build a RACI matrix and a risk register with AI, on your own project.",
+  "drop": 2,
+  "source": {
+    "name": "",
+    "url": ""
+  },
+  "sample": true,
+  "type": "Workshop",
+  "place": "Skopje",
+  "eventDate": "[date]"
+}

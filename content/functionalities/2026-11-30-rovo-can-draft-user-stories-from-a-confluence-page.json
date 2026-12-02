@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] Rovo can draft user stories from a Confluence page",
+  "category": "features",
+  "role": "product",
+  "forYourJob": "Less copy-paste between your PRD and the backlog.",
+  "recipe": "user-stories",
+  "drop": 2,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

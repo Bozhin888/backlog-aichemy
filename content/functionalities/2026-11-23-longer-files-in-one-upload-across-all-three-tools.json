@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] Longer files in one upload across all three tools",
+  "category": "updates",
+  "role": "product",
+  "forYourJob": "You can paste five interview transcripts at once.",
+  "recipe": "interview-synthesis",
+  "drop": 1,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

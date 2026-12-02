@@ -1,0 +1,11 @@
+{
+  "region": "global",
+  "headline": "[Sample] New free course on AI for project managers",
+  "whyItMatters": "Short lessons, good for the whole team before you roll out recipes.",
+  "drop": 2,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

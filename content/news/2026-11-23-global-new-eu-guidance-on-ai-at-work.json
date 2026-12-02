@@ -1,0 +1,11 @@
+{
+  "region": "global",
+  "headline": "[Sample] New EU guidance on AI at work",
+  "whyItMatters": "Check what you paste into AI tools. Keep customer data out unless your company allows it.",
+  "drop": 1,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

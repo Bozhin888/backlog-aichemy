@@ -1,0 +1,14 @@
+{
+  "region": "mk",
+  "headline": "[Event name]",
+  "whyItMatters": "Product people sharing what works. Free, in English and Macedonian.",
+  "drop": 1,
+  "source": {
+    "name": "",
+    "url": ""
+  },
+  "sample": true,
+  "type": "Meetup",
+  "place": "Skopje",
+  "eventDate": "[date]"
+}

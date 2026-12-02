@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] Claude can now turn a doc into slides",
+  "category": "features",
+  "role": "product",
+  "forYourJob": "Your roadmap narrative becomes an all-hands deck in one step.",
+  "recipe": "roadmap-narrative",
+  "drop": 2,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

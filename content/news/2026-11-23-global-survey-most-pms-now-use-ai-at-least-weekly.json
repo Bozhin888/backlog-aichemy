@@ -1,0 +1,11 @@
+{
+  "region": "global",
+  "headline": "[Sample] Survey: most PMs now use AI at least weekly",
+  "whyItMatters": "Your team probably already does. A shared way of working beats everyone guessing alone.",
+  "drop": 1,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

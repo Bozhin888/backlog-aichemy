@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] Ask for the risks first",
+  "category": "tips",
+  "role": "project",
+  "forYourJob": "Starting a prompt with \"list what could go wrong\" gives safer plans.",
+  "recipe": "launch-plan",
+  "drop": 2,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

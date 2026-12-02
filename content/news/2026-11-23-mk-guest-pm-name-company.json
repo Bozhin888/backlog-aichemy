@@ -1,0 +1,15 @@
+{
+  "region": "mk",
+  "headline": "[Guest PM name], [company]",
+  "whyItMatters": "Shares their risk register recipe.",
+  "drop": 1,
+  "source": {
+    "name": "",
+    "url": ""
+  },
+  "sample": true,
+  "type": "Guest recipe",
+  "place": "",
+  "eventDate": "",
+  "recipe": "risk-register"
+}

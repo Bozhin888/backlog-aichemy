@@ -1,0 +1,12 @@
+---
+import Base from "../layouts/Base.astro";
+import shell from "../lib/shell.html?raw";
+import { loadSiteData } from "../lib/data";
+const data = await loadSiteData();
+const json = JSON.stringify(data).replace(/</g, "\\u003c");
+---
+<Base>
+  <Fragment set:html={shell} />
+  <script is:inline set:html={`window.BA_DATA=${json};`}></script>
+  <script is:inline src="/app.js"></script>
+</Base>

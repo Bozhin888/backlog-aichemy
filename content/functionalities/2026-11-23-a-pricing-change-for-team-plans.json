@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] A pricing change for team plans",
+  "category": "pricing",
+  "role": "both",
+  "forYourJob": "Check before you expense it. Free tiers still cover every recipe here.",
+  "recipe": "competitive-brief",
+  "drop": 1,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

@@ -1,0 +1,15 @@
+{
+  "region": "mk",
+  "headline": "[Guest PM name], [company]",
+  "whyItMatters": "Shares how they run a 15-minute retro with AI.",
+  "drop": 2,
+  "source": {
+    "name": "",
+    "url": ""
+  },
+  "sample": true,
+  "type": "Guest recipe",
+  "place": "",
+  "eventDate": "",
+  "recipe": "retro-summary"
+}

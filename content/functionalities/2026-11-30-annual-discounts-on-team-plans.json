@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] Annual discounts on team plans",
+  "category": "pricing",
+  "role": "both",
+  "forYourJob": "If your team uses it daily, annual billing may now be cheaper. Check before renewing.",
+  "recipe": "business-case",
+  "drop": 2,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

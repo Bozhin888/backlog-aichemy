@@ -1,0 +1,60 @@
+
+<div class="mockbar" role="navigation" aria-label="Mockup controls">
+  <div class="wrap">
+    <b>MOCKUP v3</b>
+    <a href="#feed" data-m="feed">Home</a>
+    <a href="#drop-1" data-m="drop">Loot Drop</a>
+    <a href="#recipes" data-m="recipes">Library</a>
+    <a href="#recipe-prd-draft" data-m="recipe">Recipe</a>
+    <a href="#make" data-m="make">Make a recipe</a>
+    <a href="#mine" data-m="mine">My recipes</a>
+    <a href="#sent" data-m="sent">Sent</a>
+    <a href="#search-raci-matrix" data-m="search">Search results</a>
+    <label>State <select id="stateSel"><option value="normal">Normal</option><option value="loading">Loading</option><option value="empty">Empty</option><option value="error">Error</option></select></label>
+    <label>User <select id="userSel"><option value="out">Signed out</option><option value="in">Signed in</option></select></label>
+    <a href="#signin" data-m="signin">Sign in</a>
+    <a href="#account" data-m="account">Account</a>
+    <span>Sample content</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#feed" aria-label="Backlog AIchemy home">
+      <svg viewBox="8 5 43 54" aria-hidden="true"><rect x="13" y="6" width="10" height="7" rx="2" fill="var(--primary)"/><path fill="var(--primary)" d="M9 11 H34 A10.5 10.5 0 0 1 34 32 H9 Z"/><path fill="var(--ink)" d="M9 35 H39 A11.5 11.5 0 0 1 39 58 H9 Z"/></svg>
+      <span>Backlog <span class="ai">AI</span>chemy</span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#recipes" data-n="recipes">Recipes</a>
+      <a href="#drop-1" data-n="drop">Loot Drops</a>
+      <a href="#make" data-n="make">Make a recipe</a>
+      <a href="#mine" data-n="mine">My recipes</a>
+    </nav>
+    <button type="button" class="themebtn" id="themeBtn" aria-label="Switch to dark mode"></button>
+    <a id="acct" class="signin" href="#signin">Sign in</a>
+    <button class="brick primary menubtn" type="button" id="menuOpen" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="mtop">
+    <span class="logo"><svg viewBox="8 5 43 54" aria-hidden="true"><rect x="13" y="6" width="10" height="7" rx="2" fill="var(--primary)"/><path fill="var(--primary)" d="M9 11 H34 A10.5 10.5 0 0 1 34 32 H9 Z"/><path fill="var(--ink)" d="M9 35 H39 A11.5 11.5 0 0 1 39 58 H9 Z"/></svg><span>Backlog <span class="ai">AI</span>chemy</span></span>
+    <span class="btnrow" style="gap:8px"><button type="button" class="themebtn" id="themeBtn2" aria-label="Switch to dark mode"></button><button class="btn line" type="button" id="menuClose">Close</button></span>
+  </div>
+  <nav class="pile" aria-label="Menu links">
+    <a class="brick blue" href="#feed">Home <small>How it works</small></a>
+    <a class="brick red" href="#recipes">Recipes <small>Tested workflows</small></a>
+    <a class="brick green" href="#make">Make a recipe <small>Snap your own pieces</small></a>
+    <a class="brick orange" href="#mine">My recipes <small>Saved to your account</small></a>
+    <a class="brick yellow" href="#drop-1">Loot Drops <small>Weekly AI news</small></a>
+    <a class="brick blue" href="#subscribe">Subscribe <small>Free, weekly</small></a>
+  </nav>
+  <p class="tried" id="tried"></p>
+</div>
+
+<main id="view"></main>
+
+<footer class="site-foot"><div class="wrap">
+  <span>Backlog AIchemy · AI recipes for product and project managers · Made in Skopje</span>
+  <span>Covers ChatGPT, Claude and Jira/Rovo. Not affiliated with any of them.</span>
+</div></footer>

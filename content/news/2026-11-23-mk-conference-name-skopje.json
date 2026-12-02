@@ -1,0 +1,14 @@
+{
+  "region": "mk",
+  "headline": "[Conference name]",
+  "whyItMatters": "One day of talks on building products in the region.",
+  "drop": 1,
+  "source": {
+    "name": "",
+    "url": ""
+  },
+  "sample": true,
+  "type": "Conference",
+  "place": "Skopje",
+  "eventDate": "[date]"
+}

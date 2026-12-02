@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] Jira's AI can now summarise a whole sprint board",
+  "category": "features",
+  "role": "project",
+  "forYourJob": "Your Friday status report can start from a summary instead of a blank page.",
+  "recipe": "status-report",
+  "drop": 1,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}

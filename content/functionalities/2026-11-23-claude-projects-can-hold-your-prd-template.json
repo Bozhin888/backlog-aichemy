@@ -1,0 +1,13 @@
+{
+  "headline": "[Sample] Claude projects can hold your PRD template",
+  "category": "updates",
+  "role": "product",
+  "forYourJob": "Every PRD draft starts in your house format, so less reformatting.",
+  "recipe": "prd-draft",
+  "drop": 1,
+  "source": {
+    "name": "[Source]",
+    "url": ""
+  },
+  "sample": true
+}
